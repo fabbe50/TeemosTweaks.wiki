@@ -1,9 +1,10 @@
 Teemo's Tweaks is a mod that adds to and changes some of the fundamental things of Minecraft. 
- 
+___
 Features:
 * Some extra recipes
 * Changes to some stacksizes
 * Checking your ping from in-game
+
 Recipes: 
 * Sapling -> Stick
 * 3x Gravel -> Flint
@@ -15,10 +16,12 @@ Recipes: 
 * 4x Iron Ingot + Iron Block -> Iron Horse Armor
 * 4x Gold Ingot + Gold Block -> Gold Horse Armor
 * 4x Diamond Ingot + Diamond Block -> Diamond Horse Armor
+
 Smelting:
 * Rotten Flesh -> Leather
 * Sandstone -> 4x Glass
 * Red Sandstone -> 4x Glass
+
 Stacksizes:
 * Minecart (1 -> 16) [All types]
 * Boat (1 -> 16) [All types]
